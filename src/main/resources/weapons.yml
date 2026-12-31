@@ -1,0 +1,6 @@
+weapons:
+  thunder_blade:
+    name: "<aqua><bold>Thunder Blade</bold></aqua>"
+    material: NETHERITE_SWORD
+    custom-model-data: 1001
+    cooldown-seconds: 5

@@ -1,0 +1,18 @@
+name: THUNDERWEAPONS
+version: 1.0.0
+main: com.thunderweapons.plugin.ThunderWeaponsPlugin
+api-version: '26.2'
+description: Custom Thunder Weapons plugin with tracking, freeze, and void protection.
+
+commands:
+  ts:
+    description: ThunderWeapons give and track commands
+    usage: /ts <give|track> ...
+
+permissions:
+  thunderweapons.admin:
+    description: Give weapons and unfreeze frozen weapons
+    default: op
+  thunderweapons.track:
+    description: Track dropped Thunder weapons
+    default: true
